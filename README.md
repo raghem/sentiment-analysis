@@ -1,40 +1,63 @@
-📊 Sentiment Analysis with Neural Networks (IMDB Reviews)
+# 🎬 Sentiment Analysis with Neural Networks (IMDB Reviews)
 
-📌 Overview
-This project builds a Recurrent Neural Network (RNN) to classify IMDB movie reviews as positive or negativeusing natural language processing techniques.
+## 📌 Overview
+This project builds a deep learning model to classify IMDB movie reviews as **positive** or **negative** using Natural Language Processing (NLP) techniques.  
+A **Recurrent Neural Network (RNN)** with a Bidirectional LSTM architecture was implemented to analyze text data and predict sentiment.
 
-❓ Research Question
-Can a neural network accurately classify sentiment in movie reviews, and what level of accuracy can be achieved?
+---
 
-⚙️ Techniques Used
-	•	Text preprocessing (cleaning, tokenization)
-	•	Padding & sequence standardization
-	•	Word embeddings
-	•	Bidirectional LSTM (RNN)
-	•	Dropout (overfitting prevention)
+## ❓ Problem Statement
+Can a neural network accurately classify the sentiment of movie reviews, and how well does it generalize to unseen data?
 
-🧠 Model Architecture
-	•	Embedding Layer (100 dimensions)
-	•	Bidirectional LSTM (128 units)
-	•	Dropout Layer
-	•	Dense Layer (64 neurons)
-	•	Output Layer (Sigmoid activation)
+---
 
-📈 Results
-	•	Test Accuracy: ~75%
-	•	Balanced performance using early stopping and dropout
+## 🧠 Model Architecture
+The model was designed using the following layers:
 
-📁 Project Structure
-	•	notebooks/ → model development
-	•	report/ → full written analysis
+- **Embedding Layer** (100 dimensions)
+- **Bidirectional LSTM** (128 units)
+- **Dropout Layer** (prevents overfitting)
+- **Dense Layer** (64 neurons, ReLU activation)
+- **Output Layer** (Sigmoid activation for binary classification)
 
-🚀 Tools & Libraries
-	•	Python
-	•	TensorFlow / Keras
-	•	Pandas, NumPy
-	•	Matplotlib / Seaborn
+---
 
-📌 Key Takeaways
-	•	RNNs are effective for sentiment analysis
-	•	Proper preprocessing significantly improves performance
-	•	Overfitting must be controlled (dropout + early stopping)
+## ⚙️ Data Processing Pipeline
+To prepare the text data for modeling, the following steps were performed:
+
+- Removed unusual characters and non-ASCII text
+- Converted all text to lowercase
+- Removed punctuation and stopwords
+- Tokenized text into sequences
+- Applied padding to standardize input length (max length = 50)
+- Split dataset:
+  - 70% Training
+  - 15% Validation
+  - 15% Testing
+
+---
+
+## 📊 Results
+- **Test Accuracy:** ~75%
+- Model demonstrates solid performance in classifying sentiment on unseen data
+- Early stopping and dropout were used to prevent overfitting
+
+---
+
+## 📈 Key Insights
+- Text preprocessing significantly improves model performance
+- RNNs (LSTM) are effective for sequential text data
+- Overfitting must be controlled using techniques like dropout and early stopping
+- Some reviews may be ambiguous (neutral sentiment), limiting model accuracy
+
+---
+
+## 🛠️ Tools & Technologies
+- Python
+- TensorFlow / Keras
+- Pandas, NumPy
+- Matplotlib, Seaborn
+
+---
+
+## 📁 Project Structure
