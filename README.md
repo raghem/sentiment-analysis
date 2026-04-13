@@ -60,4 +60,6 @@ To prepare the text data for modeling, the following steps were performed:
 
 ---
 
-## 📁 Project Structure
+## Author
+- GitHub: https://github.com/raghem
+- LinkedIn: https://www.linkedin/in/raghemahamud
